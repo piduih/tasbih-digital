@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Tasbih Digital</string>
+    <string name="reminder_channel_name">Daily Dhikr Reminders</string>
+    <string name="reminder_channel_desc">Gentle daily notifications to continue your remembrance.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Tasbih Digital",
+  "description": "A serene Islamic digital tasbih app to perform daily dhikr, manage custom remembrances, set goals, and track spiritual progress with cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
